@@ -1,0 +1,37 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "total_questions": 1,
+    "exam_questions": 0,
+    "domains": {
+      "conceptual": 35,
+      "clinical": 65,
+      "advocacy": 15,
+      "education": 26,
+      "research": 12
+    },
+    "difficulty": {
+      "easy": 1,
+      "medium": 0,
+      "hard": 0
+    },
+    "last_updated": "2026-03-31"
+  },
+  "questions": [
+    {
+      "id": "q001",
+      "domain": "conceptual",
+      "subdomain": "1.1",
+      "difficulty": "easy",
+      "stem": "According to the Core Curriculum, which domain of MS nursing focuses on patient advocacy and ethical decision-making?",
+      "options": [
+        "Clinical practice",
+        "Advocacy",
+        "Education",
+        "Research"
+      ],
+      "correct_answer": 1,
+      "rationale": "The advocacy domain emphasizes ethical decision-making, patient rights, and navigating healthcare systems, distinguishing it from other domains."
+    }
+  ]
+}
